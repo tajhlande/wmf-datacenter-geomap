@@ -41,17 +41,3 @@ top-level default (codfw). Those inherited assignments are drawn as dashed arcs.
 | `src/render.js` | Pure `renderSVG(assignments, datacenters, opts)` and `renderHTML(svgFile)`; no I/O. |
 | `bin/build.js` | CLI wiring. |
 
-## Warnings worth acting on
-
-The build prints warnings rather than failing:
-
-- **DC missing from datacenters.js**: a new site appeared in geo-maps. Add it.
-- **Listed under X but mapped to Y**: Natural Earth and GeoIP disagree on a
-  country's continent, so it could pick up the wrong default. Add the code to
-  `CONTINENT_OVERRIDES` in `src/geography.js`.
-- **No map polygon**: places too small for 1:50m data (currently Gibraltar and
-  US Minor Outlying Islands). Harmless.
-
-Arcs run from the centroid of each region's largest polygon to the airport the
-site is named after. Uninhabited sub-Antarctic territories are coloured but
-get no arc (`noArcs` in `renderSVG` options); Antarctica is omitted.
