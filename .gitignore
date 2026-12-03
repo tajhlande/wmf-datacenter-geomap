@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Downloaded geo-maps and Natural Earth data (refetched by `npm run build`)
+cache/
+
+# macOS
+.DS_Store
+
+# Logs
+npm-debug.log*

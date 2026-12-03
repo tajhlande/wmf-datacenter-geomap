@@ -1,0 +1,3091 @@
+{
+  "generated": "2026-12-02T21:24:20.902Z",
+  "source": "operations/dns geo-maps at 72e2093 (2026-12-02)",
+  "commit": {
+    "sha": "72e20932bf921a15c7ef05aa74b3157be2d30e76",
+    "date": "Wed Dec 02 08:24:49 2026 +0000",
+    "subject": "Geo-Map: Update Meta mapping for December 2026"
+  },
+  "regions": [
+    {
+      "id": "AD",
+      "name": "Andorra",
+      "continent": "EU",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 1.561,
+      "lat": 42.542
+    },
+    {
+      "id": "AE",
+      "name": "United Arab Emirates",
+      "continent": "AS",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 54.298,
+      "lat": 23.902
+    },
+    {
+      "id": "AF",
+      "name": "Afghanistan",
+      "continent": "AS",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 65.926,
+      "lat": 33.819
+    },
+    {
+      "id": "AG",
+      "name": "Antigua",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -61.79,
+      "lat": 17.078
+    },
+    {
+      "id": "AI",
+      "name": "Anguilla",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -63.065,
+      "lat": 18.224
+    },
+    {
+      "id": "AL",
+      "name": "Albania",
+      "continent": "EU",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 20.052,
+      "lat": 41.135
+    },
+    {
+      "id": "AM",
+      "name": "Armenia",
+      "continent": "AS",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 44.938,
+      "lat": 40.287
+    },
+    {
+      "id": "AO",
+      "name": "Angola",
+      "continent": "AF",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad eqsin codfw ulsfo magru",
+      "lon": 17.56,
+      "lat": -12.31
+    },
+    {
+      "id": "AR",
+      "name": "Argentina",
+      "continent": "SA",
+      "first": "magru",
+      "source": "explicit",
+      "preference": "magru eqiad codfw ulsfo esams drmrs eqsin",
+      "lon": -64.748,
+      "lat": -34.535
+    },
+    {
+      "id": "AS",
+      "name": "American Samoa",
+      "continent": "OC",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqsin codfw eqiad esams drmrs magru",
+      "lon": -170.718,
+      "lat": -14.304
+    },
+    {
+      "id": "AT",
+      "name": "Austria",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 14.11,
+      "lat": 47.592
+    },
+    {
+      "id": "AU",
+      "name": "Australia",
+      "continent": "OC",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 134.207,
+      "lat": -25.632
+    },
+    {
+      "id": "AW",
+      "name": "Aruba",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -69.983,
+      "lat": 12.521
+    },
+    {
+      "id": "AX",
+      "name": "Åland",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 19.944,
+      "lat": 60.231
+    },
+    {
+      "id": "AZ",
+      "name": "Azerbaijan",
+      "continent": "AS",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 47.67,
+      "lat": 40.342
+    },
+    {
+      "id": "BA",
+      "name": "Federation of Bosnia and Herzegovina",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 17.508,
+      "lat": 44.088
+    },
+    {
+      "id": "BB",
+      "name": "Barbados",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -59.56,
+      "lat": 13.181
+    },
+    {
+      "id": "BD",
+      "name": "Bangladesh",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad drmrs esams magru",
+      "lon": 90.233,
+      "lat": 23.891
+    },
+    {
+      "id": "BE",
+      "name": "Walloon Brabant",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 4.995,
+      "lat": 50.315
+    },
+    {
+      "id": "BF",
+      "name": "Burkina Faso",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": -1.761,
+      "lat": 12.271
+    },
+    {
+      "id": "BG",
+      "name": "Bulgaria",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 25.209,
+      "lat": 42.771
+    },
+    {
+      "id": "BH",
+      "name": "Bahrain",
+      "continent": "AS",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 50.542,
+      "lat": 26.042
+    },
+    {
+      "id": "BI",
+      "name": "Burundi",
+      "continent": "AF",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqsin eqiad codfw ulsfo magru",
+      "lon": 29.875,
+      "lat": -3.359
+    },
+    {
+      "id": "BJ",
+      "name": "Benin",
+      "continent": "AF",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad eqsin codfw ulsfo magru",
+      "lon": 2.327,
+      "lat": 9.636
+    },
+    {
+      "id": "BL",
+      "name": "Saint Barthélemy",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -62.841,
+      "lat": 17.899
+    },
+    {
+      "id": "BM",
+      "name": "Bermuda",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -64.755,
+      "lat": 32.314
+    },
+    {
+      "id": "BN",
+      "name": "Brunei",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 114.592,
+      "lat": 4.49
+    },
+    {
+      "id": "BO",
+      "name": "Bolivia",
+      "continent": "SA",
+      "first": "magru",
+      "source": "explicit",
+      "preference": "magru eqiad codfw ulsfo esams drmrs eqsin",
+      "lon": -64.698,
+      "lat": -16.682
+    },
+    {
+      "id": "BQ",
+      "name": "Caribbean Netherlands",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -68.274,
+      "lat": 12.184
+    },
+    {
+      "id": "BR",
+      "name": "Brazil",
+      "continent": "SA",
+      "first": "magru",
+      "source": "explicit",
+      "preference": "magru eqiad codfw ulsfo esams drmrs eqsin",
+      "lon": -53.237,
+      "lat": -10.693
+    },
+    {
+      "id": "BS",
+      "name": "The Bahamas",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -78.038,
+      "lat": 24.701
+    },
+    {
+      "id": "BT",
+      "name": "Bhutan",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 90.402,
+      "lat": 27.412
+    },
+    {
+      "id": "BW",
+      "name": "Botswana",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": 23.809,
+      "lat": -22.165
+    },
+    {
+      "id": "BY",
+      "name": "Belarus",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 28.015,
+      "lat": 53.52
+    },
+    {
+      "id": "BZ",
+      "name": "Belize",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -88.719,
+      "lat": 17.193
+    },
+    {
+      "id": "CA-AB",
+      "name": "Alberta",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqiad codfw esams drmrs eqsin magru",
+      "lon": -114.404,
+      "lat": 54.984
+    },
+    {
+      "id": "CA-BC",
+      "name": "British Columbia",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqiad codfw esams drmrs eqsin magru",
+      "lon": -124.167,
+      "lat": 54.777
+    },
+    {
+      "id": "CA-MB",
+      "name": "Manitoba",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad ulsfo codfw esams drmrs eqsin magru",
+      "lon": -97.496,
+      "lat": 54.733
+    },
+    {
+      "id": "CA-NB",
+      "name": "New Brunswick",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs eqsin magru",
+      "lon": -66.382,
+      "lat": 46.625
+    },
+    {
+      "id": "CA-NL",
+      "name": "Newfoundland and Labrador",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo drmrs esams eqsin magru",
+      "lon": -61.889,
+      "lat": 54.225
+    },
+    {
+      "id": "CA-NS",
+      "name": "Nova Scotia",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs eqsin magru",
+      "lon": -63.966,
+      "lat": 44.915
+    },
+    {
+      "id": "CA-NT",
+      "name": "Northwest Territories",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqiad codfw esams drmrs eqsin magru",
+      "lon": -118.655,
+      "lat": 64.363
+    },
+    {
+      "id": "CA-NU",
+      "name": "Nunavut",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqiad codfw esams drmrs eqsin magru",
+      "lon": -98.531,
+      "lat": 65.907
+    },
+    {
+      "id": "CA-ON",
+      "name": "Ontario",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs eqsin magru",
+      "lon": -85.449,
+      "lat": 49.932
+    },
+    {
+      "id": "CA-PE",
+      "name": "Prince Edward Island",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs eqsin magru",
+      "lon": -63.236,
+      "lat": 46.401
+    },
+    {
+      "id": "CA-QC",
+      "name": "Quebec",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs eqsin magru",
+      "lon": -71.986,
+      "lat": 53.41
+    },
+    {
+      "id": "CA-SK",
+      "name": "Saskatchewan",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs eqsin magru",
+      "lon": -105.883,
+      "lat": 54.195
+    },
+    {
+      "id": "CA-YT",
+      "name": "Yukon",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqiad codfw esams drmrs eqsin magru",
+      "lon": -135.182,
+      "lat": 63.462
+    },
+    {
+      "id": "CC",
+      "name": "Cocos",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 96.842,
+      "lat": -12.168
+    },
+    {
+      "id": "CD",
+      "name": "Democratic Republic of the Congo",
+      "continent": "AF",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad eqsin codfw ulsfo magru",
+      "lon": 23.638,
+      "lat": -2.865
+    },
+    {
+      "id": "CF",
+      "name": "Central African Republic",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": 20.462,
+      "lat": 6.572
+    },
+    {
+      "id": "CG",
+      "name": "Republic of the Congo",
+      "continent": "AF",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad eqsin codfw ulsfo magru",
+      "lon": 15.221,
+      "lat": -0.837
+    },
+    {
+      "id": "CH",
+      "name": "Switzerland",
+      "continent": "EU",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 8.206,
+      "lat": 46.799
+    },
+    {
+      "id": "CI",
+      "name": "Ivory Coast",
+      "continent": "AF",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqsin eqiad codfw ulsfo magru",
+      "lon": -5.57,
+      "lat": 7.626
+    },
+    {
+      "id": "CK",
+      "name": "Cook Islands",
+      "continent": "OC",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqsin codfw eqiad esams drmrs magru",
+      "lon": -159.787,
+      "lat": -21.219
+    },
+    {
+      "id": "CL",
+      "name": "Chile",
+      "continent": "SA",
+      "first": "magru",
+      "source": "explicit",
+      "preference": "magru eqiad codfw ulsfo drmrs esams eqsin",
+      "lon": -70.95,
+      "lat": -34.362
+    },
+    {
+      "id": "CM",
+      "name": "Cameroon",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": 12.734,
+      "lat": 5.681
+    },
+    {
+      "id": "CN",
+      "name": "People's Republic of China",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 103.346,
+      "lat": 36.757
+    },
+    {
+      "id": "CO",
+      "name": "Colombia",
+      "continent": "SA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo magru esams drmrs eqsin",
+      "lon": -73.077,
+      "lat": 3.904
+    },
+    {
+      "id": "CR",
+      "name": "Costa Rica",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -84.19,
+      "lat": 9.976
+    },
+    {
+      "id": "CU",
+      "name": "Cuba",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -78.913,
+      "lat": 21.629
+    },
+    {
+      "id": "CV",
+      "name": "Cape Verde",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": -23.637,
+      "lat": 15.082
+    },
+    {
+      "id": "CW",
+      "name": "Curaçao",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -68.971,
+      "lat": 12.196
+    },
+    {
+      "id": "CX",
+      "name": "Christmas Island",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 105.662,
+      "lat": -10.493
+    },
+    {
+      "id": "CY",
+      "name": "Cyprus",
+      "continent": "EU",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 33.006,
+      "lat": 34.917
+    },
+    {
+      "id": "CZ",
+      "name": "Czech Republic",
+      "continent": "EU",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 15.319,
+      "lat": 49.738
+    },
+    {
+      "id": "DE",
+      "name": "Germany",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 10.352,
+      "lat": 51.032
+    },
+    {
+      "id": "DJ",
+      "name": "Djibouti",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 42.56,
+      "lat": 11.748
+    },
+    {
+      "id": "DK",
+      "name": "Denmark",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 9.348,
+      "lat": 56.231
+    },
+    {
+      "id": "DM",
+      "name": "Dominica",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -61.358,
+      "lat": 15.439
+    },
+    {
+      "id": "DO",
+      "name": "Dominican Republic",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -70.505,
+      "lat": 18.895
+    },
+    {
+      "id": "DZ",
+      "name": "Algeria",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": 2.631,
+      "lat": 28.056
+    },
+    {
+      "id": "EC",
+      "name": "Ecuador",
+      "continent": "SA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw magru ulsfo drmrs esams eqsin",
+      "lon": -78.389,
+      "lat": -1.445
+    },
+    {
+      "id": "EE",
+      "name": "Estonia",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 25.838,
+      "lat": 58.683
+    },
+    {
+      "id": "EG",
+      "name": "Egypt",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 29.878,
+      "lat": 26.46
+    },
+    {
+      "id": "EH",
+      "name": "Western Sahara",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": -12.271,
+      "lat": 24.212
+    },
+    {
+      "id": "ER",
+      "name": "Eritrea",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": 38.849,
+      "lat": 15.359
+    },
+    {
+      "id": "ES",
+      "name": "Spain",
+      "continent": "EU",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": -3.573,
+      "lat": 40.372
+    },
+    {
+      "id": "ET",
+      "name": "Ethiopia",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": 39.61,
+      "lat": 8.614
+    },
+    {
+      "id": "FI",
+      "name": "Finland",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 26.206,
+      "lat": 64.261
+    },
+    {
+      "id": "FJ",
+      "name": "Fiji",
+      "continent": "OC",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqsin codfw eqiad esams drmrs magru",
+      "lon": 177.973,
+      "lat": -17.823
+    },
+    {
+      "id": "FK",
+      "name": "Falkland Islands",
+      "continent": "SA",
+      "first": "eqiad",
+      "source": "default:SA",
+      "preference": "eqiad codfw magru esams drmrs ulsfo eqsin",
+      "lon": -58.758,
+      "lat": -51.745
+    },
+    {
+      "id": "FM",
+      "name": "Federated States of Micronesia",
+      "continent": "OC",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 158.233,
+      "lat": 6.886
+    },
+    {
+      "id": "FO",
+      "name": "Faroe Islands",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": -6.884,
+      "lat": 62.17
+    },
+    {
+      "id": "FR",
+      "name": "France",
+      "continent": "EU",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 2.461,
+      "lat": 46.572
+    },
+    {
+      "id": "GA",
+      "name": "Gabon",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": 11.789,
+      "lat": -0.586
+    },
+    {
+      "id": "GB",
+      "name": "England",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": -1.461,
+      "lat": 52.572
+    },
+    {
+      "id": "GD",
+      "name": "Grenada",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -61.682,
+      "lat": 12.117
+    },
+    {
+      "id": "GE",
+      "name": "Georgia",
+      "continent": "AS",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 43.524,
+      "lat": 42.173
+    },
+    {
+      "id": "GF",
+      "name": "French Guiana",
+      "continent": "SA",
+      "first": "eqiad",
+      "source": "default:SA",
+      "preference": "eqiad codfw magru esams drmrs ulsfo eqsin",
+      "lon": -53.248,
+      "lat": 3.925
+    },
+    {
+      "id": "GG",
+      "name": "Guernsey",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": -2.572,
+      "lat": 49.468
+    },
+    {
+      "id": "GH",
+      "name": "Ghana",
+      "continent": "AF",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqsin eqiad codfw ulsfo magru",
+      "lon": -1.217,
+      "lat": 7.948
+    },
+    {
+      "id": "GL",
+      "name": "Greenland",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -41.803,
+      "lat": 73.084
+    },
+    {
+      "id": "GM",
+      "name": "The Gambia",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": -15.396,
+      "lat": 13.451
+    },
+    {
+      "id": "GN",
+      "name": "Guinea",
+      "continent": "AF",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqsin eqiad codfw ulsfo magru",
+      "lon": -10.934,
+      "lat": 10.437
+    },
+    {
+      "id": "GP",
+      "name": "Guadeloupe",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -61.675,
+      "lat": 16.166
+    },
+    {
+      "id": "GQ",
+      "name": "Equatorial Guinea",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": 10.47,
+      "lat": 1.565
+    },
+    {
+      "id": "GR",
+      "name": "Greece",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 22.566,
+      "lat": 39.461
+    },
+    {
+      "id": "GS",
+      "name": "South Georgia and the South Sandwich Islands",
+      "continent": "AN",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -36.694,
+      "lat": -54.364
+    },
+    {
+      "id": "GT",
+      "name": "Guatemala",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -90.367,
+      "lat": 15.69
+    },
+    {
+      "id": "GU",
+      "name": "Guam",
+      "continent": "OC",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 144.768,
+      "lat": 13.442
+    },
+    {
+      "id": "GW",
+      "name": "Guinea-Bissau",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": -14.924,
+      "lat": 12.064
+    },
+    {
+      "id": "GY",
+      "name": "Guyana",
+      "continent": "SA",
+      "first": "eqiad",
+      "source": "default:SA",
+      "preference": "eqiad codfw magru esams drmrs ulsfo eqsin",
+      "lon": -58.98,
+      "lat": 4.79
+    },
+    {
+      "id": "HK",
+      "name": "Hong Kong",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad drmrs esams magru",
+      "lon": 114.139,
+      "lat": 22.439
+    },
+    {
+      "id": "HM",
+      "name": "Heard Island and McDonald Islands",
+      "continent": "AN",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": 73.52,
+      "lat": -53.087
+    },
+    {
+      "id": "HN",
+      "name": "Honduras",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -86.618,
+      "lat": 14.826
+    },
+    {
+      "id": "HR",
+      "name": "Croatia",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 16.419,
+      "lat": 45.157
+    },
+    {
+      "id": "HT",
+      "name": "Haiti",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -72.677,
+      "lat": 18.928
+    },
+    {
+      "id": "HU",
+      "name": "Hungary",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 19.379,
+      "lat": 47.166
+    },
+    {
+      "id": "ID",
+      "name": "Indonesia",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad drmrs esams magru",
+      "lon": 114.014,
+      "lat": -0.191
+    },
+    {
+      "id": "IE",
+      "name": "Ireland",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": -8.142,
+      "lat": 53.161
+    },
+    {
+      "id": "IL",
+      "name": "Israel",
+      "continent": "AS",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 34.991,
+      "lat": 31.433
+    },
+    {
+      "id": "IM",
+      "name": "Isle of Man",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": -4.539,
+      "lat": 54.224
+    },
+    {
+      "id": "IN",
+      "name": "India",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin drmrs esams eqiad codfw ulsfo magru",
+      "lon": 79.534,
+      "lat": 22.8
+    },
+    {
+      "id": "IO",
+      "name": "British Indian Ocean Territory",
+      "continent": "AS",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 72.445,
+      "lat": -7.331
+    },
+    {
+      "id": "IQ",
+      "name": "Iraq",
+      "continent": "AS",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 43.774,
+      "lat": 33.01
+    },
+    {
+      "id": "IR",
+      "name": "Iran",
+      "continent": "AS",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 54.44,
+      "lat": 32.532
+    },
+    {
+      "id": "IS",
+      "name": "Iceland",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": -18.58,
+      "lat": 64.998
+    },
+    {
+      "id": "IT",
+      "name": "Italy",
+      "continent": "EU",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 12.301,
+      "lat": 43.486
+    },
+    {
+      "id": "JE",
+      "name": "Jersey",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": -2.127,
+      "lat": 49.218
+    },
+    {
+      "id": "JM",
+      "name": "Jamaica",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -77.314,
+      "lat": 18.157
+    },
+    {
+      "id": "JO",
+      "name": "Jordan",
+      "continent": "AS",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 36.758,
+      "lat": 31.239
+    },
+    {
+      "id": "JP",
+      "name": "Japan",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad drmrs esams magru",
+      "lon": 137.883,
+      "lat": 36.634
+    },
+    {
+      "id": "KE",
+      "name": "Kenya",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 37.796,
+      "lat": 0.6
+    },
+    {
+      "id": "KG",
+      "name": "Kyrgyzstan",
+      "continent": "AS",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 74.509,
+      "lat": 41.474
+    },
+    {
+      "id": "KH",
+      "name": "Cambodia",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 104.906,
+      "lat": 12.72
+    },
+    {
+      "id": "KI",
+      "name": "Kiribati",
+      "continent": "OC",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": -157.374,
+      "lat": 1.854
+    },
+    {
+      "id": "KM",
+      "name": "Comoros",
+      "continent": "AF",
+      "first": "esams",
+      "source": "default:AF",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 43.339,
+      "lat": -11.654
+    },
+    {
+      "id": "KN",
+      "name": "Saint Kitts and Nevis",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -62.748,
+      "lat": 17.327
+    },
+    {
+      "id": "KP",
+      "name": "North Korea",
+      "continent": "AS",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo codfw eqiad esams drmrs eqsin magru",
+      "lon": 127.16,
+      "lat": 40.14
+    },
+    {
+      "id": "KR",
+      "name": "South Korea",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad drmrs esams magru",
+      "lon": 127.868,
+      "lat": 36.451
+    },
+    {
+      "id": "KW",
+      "name": "Kuwait",
+      "continent": "AS",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 47.563,
+      "lat": 29.316
+    },
+    {
+      "id": "KY",
+      "name": "Cayman Islands",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -81.285,
+      "lat": 19.321
+    },
+    {
+      "id": "KZ",
+      "name": "Kazakhstan",
+      "continent": "AS",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": 67.247,
+      "lat": 48.362
+    },
+    {
+      "id": "LA",
+      "name": "Laos",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad drmrs esams magru",
+      "lon": 103.775,
+      "lat": 18.487
+    },
+    {
+      "id": "LB",
+      "name": "Lebanon",
+      "continent": "AS",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 35.878,
+      "lat": 33.922
+    },
+    {
+      "id": "LC",
+      "name": "Saint Lucia",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -60.97,
+      "lat": 13.895
+    },
+    {
+      "id": "LI",
+      "name": "Liechtenstein",
+      "continent": "EU",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 9.536,
+      "lat": 47.137
+    },
+    {
+      "id": "LK",
+      "name": "Sri Lanka",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin drmrs esams eqiad codfw ulsfo magru",
+      "lon": 80.704,
+      "lat": 7.607
+    },
+    {
+      "id": "LR",
+      "name": "Liberia",
+      "continent": "AF",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqsin eqiad codfw ulsfo magru",
+      "lon": -9.32,
+      "lat": 6.452
+    },
+    {
+      "id": "LS",
+      "name": "Lesotho",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 28.229,
+      "lat": -29.579
+    },
+    {
+      "id": "LT",
+      "name": "Lithuania",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 23.902,
+      "lat": 55.324
+    },
+    {
+      "id": "LU",
+      "name": "Luxembourg",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 6.072,
+      "lat": 49.767
+    },
+    {
+      "id": "LV",
+      "name": "Latvia",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 24.92,
+      "lat": 56.86
+    },
+    {
+      "id": "LY",
+      "name": "Libya",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 18.067,
+      "lat": 27.017
+    },
+    {
+      "id": "MA",
+      "name": "Morocco",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": -8.728,
+      "lat": 29.767
+    },
+    {
+      "id": "MC",
+      "name": "Monaco",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 7.406,
+      "lat": 43.753
+    },
+    {
+      "id": "MD",
+      "name": "Moldova",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 28.466,
+      "lat": 47.187
+    },
+    {
+      "id": "ME",
+      "name": "Montenegro",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 19.239,
+      "lat": 42.788
+    },
+    {
+      "id": "MF",
+      "name": "Saint Martin",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -63.06,
+      "lat": 18.089
+    },
+    {
+      "id": "MG",
+      "name": "Madagascar",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 46.741,
+      "lat": -19.32
+    },
+    {
+      "id": "MH",
+      "name": "Marshall Islands",
+      "continent": "OC",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 171.186,
+      "lat": 7.106
+    },
+    {
+      "id": "MK",
+      "name": "North Macedonia",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 21.681,
+      "lat": 41.595
+    },
+    {
+      "id": "ML",
+      "name": "Mali",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": -3.59,
+      "lat": 17.315
+    },
+    {
+      "id": "MM",
+      "name": "Myanmar",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 96.495,
+      "lat": 21.15
+    },
+    {
+      "id": "MN",
+      "name": "Mongolia",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 103.124,
+      "lat": 46.956
+    },
+    {
+      "id": "MO",
+      "name": "Macau",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 113.509,
+      "lat": 22.223
+    },
+    {
+      "id": "MP",
+      "name": "Northern Mariana Islands",
+      "continent": "OC",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 145.744,
+      "lat": 15.181
+    },
+    {
+      "id": "MQ",
+      "name": "Martinique",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -61.021,
+      "lat": 14.658
+    },
+    {
+      "id": "MR",
+      "name": "Mauritania",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": -10.369,
+      "lat": 20.221
+    },
+    {
+      "id": "MS",
+      "name": "Montserrat",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -62.185,
+      "lat": 16.739
+    },
+    {
+      "id": "MT",
+      "name": "Malta",
+      "continent": "EU",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 14.443,
+      "lat": 35.89
+    },
+    {
+      "id": "MU",
+      "name": "Mauritius",
+      "continent": "AF",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin esams drmrs eqiad codfw ulsfo magru",
+      "lon": 57.571,
+      "lat": -20.278
+    },
+    {
+      "id": "MV",
+      "name": "Maldives",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad drmrs esams magru",
+      "lon": 73.411,
+      "lat": 3.261
+    },
+    {
+      "id": "MW",
+      "name": "Malawi",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 34.282,
+      "lat": -13.206
+    },
+    {
+      "id": "MX",
+      "name": "Mexico",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "explicit",
+      "preference": "codfw ulsfo eqiad esams drmrs eqsin magru",
+      "lon": -102.153,
+      "lat": 23.917
+    },
+    {
+      "id": "MY",
+      "name": "Malaysia",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad drmrs esams magru",
+      "lon": 114.717,
+      "lat": 3.615
+    },
+    {
+      "id": "MZ",
+      "name": "Mozambique",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 35.603,
+      "lat": -17.196
+    },
+    {
+      "id": "NA",
+      "name": "Namibia",
+      "continent": "AF",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad eqsin codfw ulsfo magru",
+      "lon": 17.195,
+      "lat": -22.07
+    },
+    {
+      "id": "NC",
+      "name": "New Caledonia",
+      "continent": "OC",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 165.481,
+      "lat": -21.325
+    },
+    {
+      "id": "NE",
+      "name": "Niger",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 9.332,
+      "lat": 17.412
+    },
+    {
+      "id": "NF",
+      "name": "Norfolk Island",
+      "continent": "OC",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqsin codfw eqiad esams drmrs magru",
+      "lon": 167.949,
+      "lat": -29.051
+    },
+    {
+      "id": "NG",
+      "name": "Nigeria",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 8.08,
+      "lat": 9.592
+    },
+    {
+      "id": "NI",
+      "name": "Nicaragua",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -85.032,
+      "lat": 12.845
+    },
+    {
+      "id": "NL",
+      "name": "Netherlands",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 5.633,
+      "lat": 52.276
+    },
+    {
+      "id": "NO",
+      "name": "Norway",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 12.159,
+      "lat": 63.786
+    },
+    {
+      "id": "NP",
+      "name": "Nepal",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad drmrs esams magru",
+      "lon": 83.947,
+      "lat": 28.258
+    },
+    {
+      "id": "NR",
+      "name": "Nauru",
+      "continent": "OC",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 166.933,
+      "lat": -0.519
+    },
+    {
+      "id": "NU",
+      "name": "Niue",
+      "continent": "OC",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqsin codfw eqiad esams drmrs magru",
+      "lon": -169.87,
+      "lat": -19.049
+    },
+    {
+      "id": "NZ",
+      "name": "New Zealand",
+      "continent": "OC",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqsin codfw eqiad esams drmrs magru",
+      "lon": 170.611,
+      "lat": -43.949
+    },
+    {
+      "id": "OM",
+      "name": "Oman",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin drmrs esams eqiad ulsfo codfw magru",
+      "lon": 56.056,
+      "lat": 20.557
+    },
+    {
+      "id": "PA",
+      "name": "Panama",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -80.111,
+      "lat": 8.527
+    },
+    {
+      "id": "PE",
+      "name": "Peru",
+      "continent": "SA",
+      "first": "magru",
+      "source": "explicit",
+      "preference": "magru eqiad codfw ulsfo esams drmrs eqsin",
+      "lon": -74.421,
+      "lat": -9.107
+    },
+    {
+      "id": "PF",
+      "name": "French Polynesia",
+      "continent": "OC",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqsin codfw eqiad esams drmrs magru",
+      "lon": -149.42,
+      "lat": -17.663
+    },
+    {
+      "id": "PG",
+      "name": "Papua New Guinea",
+      "continent": "OC",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqsin codfw eqiad esams drmrs magru",
+      "lon": 144.234,
+      "lat": -6.605
+    },
+    {
+      "id": "PH",
+      "name": "Philippines",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad drmrs esams magru",
+      "lon": 121.42,
+      "lat": 15.947
+    },
+    {
+      "id": "PK",
+      "name": "Pakistan",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin drmrs esams eqiad codfw ulsfo magru",
+      "lon": 69.168,
+      "lat": 29.884
+    },
+    {
+      "id": "PL",
+      "name": "Poland",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 19.42,
+      "lat": 52.112
+    },
+    {
+      "id": "PM",
+      "name": "Saint Pierre and Miquelon",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -56.327,
+      "lat": 46.946
+    },
+    {
+      "id": "PN",
+      "name": "Pitcairn Islands",
+      "continent": "OC",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqsin codfw eqiad esams drmrs magru",
+      "lon": -128.317,
+      "lat": -24.365
+    },
+    {
+      "id": "PR",
+      "name": "Puerto Rico",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -66.482,
+      "lat": 18.231
+    },
+    {
+      "id": "PS",
+      "name": "West Bank",
+      "continent": "AS",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 35.248,
+      "lat": 31.947
+    },
+    {
+      "id": "PT",
+      "name": "Portugal",
+      "continent": "EU",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": -7.985,
+      "lat": 39.652
+    },
+    {
+      "id": "PW",
+      "name": "Palau",
+      "continent": "OC",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 134.58,
+      "lat": 7.513
+    },
+    {
+      "id": "PY",
+      "name": "Paraguay",
+      "continent": "SA",
+      "first": "magru",
+      "source": "explicit",
+      "preference": "magru eqiad codfw ulsfo esams drmrs eqsin",
+      "lon": -58.443,
+      "lat": -23.209
+    },
+    {
+      "id": "QA",
+      "name": "Qatar",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin drmrs esams eqiad codfw ulsfo magru",
+      "lon": 51.185,
+      "lat": 25.305
+    },
+    {
+      "id": "RE",
+      "name": "Réunion",
+      "continent": "AF",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin drmrs esams eqiad codfw ulsfo magru",
+      "lon": 55.541,
+      "lat": -21.118
+    },
+    {
+      "id": "RO",
+      "name": "Romania",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 24.983,
+      "lat": 45.848
+    },
+    {
+      "id": "RS",
+      "name": "Serbia",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 21.073,
+      "lat": 43.772
+    },
+    {
+      "id": "RU",
+      "name": "Russia",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 95.14,
+      "lat": 65.743
+    },
+    {
+      "id": "RW",
+      "name": "Rwanda",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 29.92,
+      "lat": -1.99
+    },
+    {
+      "id": "SA",
+      "name": "Saudi Arabia",
+      "continent": "AS",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": 44.665,
+      "lat": 24.089
+    },
+    {
+      "id": "SB",
+      "name": "Solomon Islands",
+      "continent": "OC",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqsin codfw eqiad esams drmrs magru",
+      "lon": 160.169,
+      "lat": -9.625
+    },
+    {
+      "id": "SC",
+      "name": "Seychelles",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 55.476,
+      "lat": -4.661
+    },
+    {
+      "id": "SD",
+      "name": "Sudan",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": 29.907,
+      "lat": 15.968
+    },
+    {
+      "id": "SE",
+      "name": "Sweden",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 16.247,
+      "lat": 62.434
+    },
+    {
+      "id": "SG",
+      "name": "Singapore",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad drmrs esams magru",
+      "lon": 103.817,
+      "lat": 1.359
+    },
+    {
+      "id": "SH",
+      "name": "Saint Helena",
+      "continent": "AF",
+      "first": "esams",
+      "source": "default:AF",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": -5.716,
+      "lat": -15.959
+    },
+    {
+      "id": "SI",
+      "name": "Slovenia",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 14.801,
+      "lat": 46.116
+    },
+    {
+      "id": "SJ",
+      "name": "Svalbard",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 15.943,
+      "lat": 78.556
+    },
+    {
+      "id": "SK",
+      "name": "Slovakia",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 19.469,
+      "lat": 48.711
+    },
+    {
+      "id": "SL",
+      "name": "Sierra Leone",
+      "continent": "AF",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqsin eqiad codfw ulsfo magru",
+      "lon": -11.785,
+      "lat": 8.571
+    },
+    {
+      "id": "SM",
+      "name": "San Marino",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 12.459,
+      "lat": 43.942
+    },
+    {
+      "id": "SN",
+      "name": "Senegal",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": -14.469,
+      "lat": 14.365
+    },
+    {
+      "id": "SO",
+      "name": "Somalia",
+      "continent": "AF",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqsin eqiad codfw ulsfo magru",
+      "lon": 45.679,
+      "lat": 4.739
+    },
+    {
+      "id": "SR",
+      "name": "Suriname",
+      "continent": "SA",
+      "first": "eqiad",
+      "source": "default:SA",
+      "preference": "eqiad codfw magru esams drmrs ulsfo eqsin",
+      "lon": -55.912,
+      "lat": 4.13
+    },
+    {
+      "id": "SS",
+      "name": "South Sudan",
+      "continent": "AF",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad eqsin codfw ulsfo magru",
+      "lon": 30.251,
+      "lat": 7.309
+    },
+    {
+      "id": "ST",
+      "name": "São Tomé and Príncipe",
+      "continent": "AF",
+      "first": "esams",
+      "source": "default:AF",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 6.607,
+      "lat": 0.238
+    },
+    {
+      "id": "SV",
+      "name": "El Salvador",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -88.871,
+      "lat": 13.74
+    },
+    {
+      "id": "SX",
+      "name": "Sint Maarten",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -63.057,
+      "lat": 18.051
+    },
+    {
+      "id": "SY",
+      "name": "Syria",
+      "continent": "AS",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 38.484,
+      "lat": 35.017
+    },
+    {
+      "id": "SZ",
+      "name": "Eswatini",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 31.482,
+      "lat": -26.558
+    },
+    {
+      "id": "TC",
+      "name": "Turks and Caicos Islands",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -71.741,
+      "lat": 21.812
+    },
+    {
+      "id": "TD",
+      "name": "Chad",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad eqsin codfw ulsfo magru",
+      "lon": 18.635,
+      "lat": 15.275
+    },
+    {
+      "id": "TF",
+      "name": "French Southern and Antarctic Lands",
+      "continent": "AN",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": 69.495,
+      "lat": -49.304
+    },
+    {
+      "id": "TG",
+      "name": "Togo",
+      "continent": "AF",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad eqsin codfw ulsfo magru",
+      "lon": 0.964,
+      "lat": 8.521
+    },
+    {
+      "id": "TH",
+      "name": "Thailand",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad drmrs esams magru",
+      "lon": 101.004,
+      "lat": 15.099
+    },
+    {
+      "id": "TJ",
+      "name": "Tajikistan",
+      "continent": "AS",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 71.027,
+      "lat": 38.535
+    },
+    {
+      "id": "TK",
+      "name": "Tokelau",
+      "continent": "OC",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqsin codfw eqiad esams drmrs magru",
+      "lon": -172.488,
+      "lat": -8.565
+    },
+    {
+      "id": "TL",
+      "name": "East Timor",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad drmrs esams magru",
+      "lon": 125.923,
+      "lat": -8.81
+    },
+    {
+      "id": "TM",
+      "name": "Turkmenistan",
+      "continent": "AS",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 59.448,
+      "lat": 39.125
+    },
+    {
+      "id": "TN",
+      "name": "Tunisia",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 9.551,
+      "lat": 34.089
+    },
+    {
+      "id": "TO",
+      "name": "Tonga",
+      "continent": "OC",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": -175.217,
+      "lat": -21.167
+    },
+    {
+      "id": "TR",
+      "name": "Turkey",
+      "continent": "AS",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqiad codfw ulsfo eqsin magru",
+      "lon": 35.41,
+      "lat": 39.062
+    },
+    {
+      "id": "TT",
+      "name": "Trinidad and Tobago",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -61.293,
+      "lat": 10.421
+    },
+    {
+      "id": "TV",
+      "name": "Tuvalu",
+      "continent": "OC",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 179.206,
+      "lat": -8.503
+    },
+    {
+      "id": "TW",
+      "name": "Taiwan",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad esams drmrs magru",
+      "lon": 120.959,
+      "lat": 23.748
+    },
+    {
+      "id": "TZ",
+      "name": "Tanzania",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 34.787,
+      "lat": -6.269
+    },
+    {
+      "id": "UA",
+      "name": "Ukraine",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 31.315,
+      "lat": 49.197
+    },
+    {
+      "id": "UG",
+      "name": "Uganda",
+      "continent": "AF",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqsin eqiad codfw ulsfo magru",
+      "lon": 32.369,
+      "lat": 1.274
+    },
+    {
+      "id": "US-AK",
+      "name": "Alaska",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo codfw eqiad drmrs esams eqsin magru",
+      "lon": -152.617,
+      "lat": 64.318
+    },
+    {
+      "id": "US-AL",
+      "name": "Alabama",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -86.832,
+      "lat": 32.782
+    },
+    {
+      "id": "US-AR",
+      "name": "Arkansas",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "explicit",
+      "preference": "codfw eqiad ulsfo esams drmrs magru eqsin",
+      "lon": -92.448,
+      "lat": 34.898
+    },
+    {
+      "id": "US-AZ",
+      "name": "Arizona",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo codfw eqiad esams drmrs magru eqsin",
+      "lon": -111.656,
+      "lat": 34.273
+    },
+    {
+      "id": "US-CA",
+      "name": "California",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo codfw eqiad esams drmrs magru eqsin",
+      "lon": -119.464,
+      "lat": 37.187
+    },
+    {
+      "id": "US-CO",
+      "name": "Colorado",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "explicit",
+      "preference": "codfw ulsfo eqiad esams drmrs magru eqsin",
+      "lon": -105.533,
+      "lat": 38.999
+    },
+    {
+      "id": "US-CT",
+      "name": "Connecticut",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -72.726,
+      "lat": 41.627
+    },
+    {
+      "id": "US-DC",
+      "name": "Washington",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -77.019,
+      "lat": 38.918
+    },
+    {
+      "id": "US-DE",
+      "name": "Delaware",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -75.504,
+      "lat": 38.993
+    },
+    {
+      "id": "US-FL",
+      "name": "Florida",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -82.458,
+      "lat": 28.657
+    },
+    {
+      "id": "US-GA",
+      "name": "Georgia",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -83.447,
+      "lat": 32.649
+    },
+    {
+      "id": "US-HI",
+      "name": "Hawaii",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo codfw eqiad esams drmrs eqsin magru",
+      "lon": -155.51,
+      "lat": 19.612
+    },
+    {
+      "id": "US-IA",
+      "name": "Iowa",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "explicit",
+      "preference": "codfw eqiad ulsfo esams drmrs magru eqsin",
+      "lon": -93.491,
+      "lat": 42.088
+    },
+    {
+      "id": "US-ID",
+      "name": "Idaho",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo codfw eqiad esams drmrs magru eqsin",
+      "lon": -114.605,
+      "lat": 44.354
+    },
+    {
+      "id": "US-IL",
+      "name": "Illinois",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -89.154,
+      "lat": 40.101
+    },
+    {
+      "id": "US-IN",
+      "name": "Indiana",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -86.289,
+      "lat": 39.904
+    },
+    {
+      "id": "US-KS",
+      "name": "Kansas",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "explicit",
+      "preference": "codfw eqiad ulsfo esams drmrs magru eqsin",
+      "lon": -98.367,
+      "lat": 38.494
+    },
+    {
+      "id": "US-KY",
+      "name": "Kentucky",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -85.296,
+      "lat": 37.54
+    },
+    {
+      "id": "US-LA",
+      "name": "Louisiana",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "explicit",
+      "preference": "codfw eqiad ulsfo esams drmrs magru eqsin",
+      "lon": -92.006,
+      "lat": 31.079
+    },
+    {
+      "id": "US-MA",
+      "name": "Massachusetts",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -71.819,
+      "lat": 42.275
+    },
+    {
+      "id": "US-MD",
+      "name": "Maryland",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -76.795,
+      "lat": 39.069
+    },
+    {
+      "id": "US-ME",
+      "name": "Maine",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -69.255,
+      "lat": 45.392
+    },
+    {
+      "id": "US-MI",
+      "name": "Michigan",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -85.674,
+      "lat": 44.838
+    },
+    {
+      "id": "US-MN",
+      "name": "Minnesota",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -94.198,
+      "lat": 46.31
+    },
+    {
+      "id": "US-MO",
+      "name": "Missouri",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "explicit",
+      "preference": "codfw eqiad ulsfo esams drmrs magru eqsin",
+      "lon": -92.472,
+      "lat": 38.373
+    },
+    {
+      "id": "US-MS",
+      "name": "Mississippi",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "explicit",
+      "preference": "codfw eqiad ulsfo esams drmrs magru eqsin",
+      "lon": -89.674,
+      "lat": 32.75
+    },
+    {
+      "id": "US-MT",
+      "name": "Montana",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo codfw eqiad esams drmrs magru eqsin",
+      "lon": -109.613,
+      "lat": 47.051
+    },
+    {
+      "id": "US-NC",
+      "name": "North Carolina",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -79.413,
+      "lat": 35.57
+    },
+    {
+      "id": "US-ND",
+      "name": "North Dakota",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "explicit",
+      "preference": "codfw eqiad ulsfo esams drmrs magru eqsin",
+      "lon": -100.456,
+      "lat": 47.449
+    },
+    {
+      "id": "US-NE",
+      "name": "Nebraska",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "explicit",
+      "preference": "codfw eqiad ulsfo esams drmrs magru eqsin",
+      "lon": -99.775,
+      "lat": 41.542
+    },
+    {
+      "id": "US-NH",
+      "name": "New Hampshire",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -71.582,
+      "lat": 43.682
+    },
+    {
+      "id": "US-NJ",
+      "name": "New Jersey",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -74.668,
+      "lat": 40.194
+    },
+    {
+      "id": "US-NM",
+      "name": "New Mexico",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "explicit",
+      "preference": "codfw ulsfo eqiad esams drmrs magru eqsin",
+      "lon": -106.115,
+      "lat": 34.408
+    },
+    {
+      "id": "US-NV",
+      "name": "Nevada",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo codfw eqiad esams drmrs magru eqsin",
+      "lon": -116.628,
+      "lat": 39.329
+    },
+    {
+      "id": "US-NY",
+      "name": "New York",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -75.768,
+      "lat": 43.051
+    },
+    {
+      "id": "US-OH",
+      "name": "Ohio",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -82.718,
+      "lat": 40.413
+    },
+    {
+      "id": "US-OK",
+      "name": "Oklahoma",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "explicit",
+      "preference": "codfw eqiad ulsfo esams drmrs magru eqsin",
+      "lon": -97.497,
+      "lat": 35.595
+    },
+    {
+      "id": "US-OR",
+      "name": "Oregon",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo codfw eqiad esams drmrs magru eqsin",
+      "lon": -120.551,
+      "lat": 43.939
+    },
+    {
+      "id": "US-PA",
+      "name": "Pennsylvania",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -77.84,
+      "lat": 40.904
+    },
+    {
+      "id": "US-RI",
+      "name": "Rhode Island",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -71.597,
+      "lat": 41.701
+    },
+    {
+      "id": "US-SC",
+      "name": "South Carolina",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -80.894,
+      "lat": 33.918
+    },
+    {
+      "id": "US-SD",
+      "name": "South Dakota",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "explicit",
+      "preference": "codfw eqiad ulsfo esams drmrs magru eqsin",
+      "lon": -100.219,
+      "lat": 44.449
+    },
+    {
+      "id": "US-TN",
+      "name": "Tennessee",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -86.347,
+      "lat": 35.868
+    },
+    {
+      "id": "US-TX",
+      "name": "Texas",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "explicit",
+      "preference": "codfw eqiad ulsfo esams drmrs magru eqsin",
+      "lon": -99.329,
+      "lat": 31.486
+    },
+    {
+      "id": "US-UT",
+      "name": "Utah",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo codfw eqiad esams drmrs magru eqsin",
+      "lon": -111.666,
+      "lat": 39.309
+    },
+    {
+      "id": "US-VA",
+      "name": "Virginia",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -78.895,
+      "lat": 37.533
+    },
+    {
+      "id": "US-VT",
+      "name": "Vermont",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -72.67,
+      "lat": 44.07
+    },
+    {
+      "id": "US-WA",
+      "name": "Washington",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo codfw eqiad esams drmrs magru eqsin",
+      "lon": -120.421,
+      "lat": 47.377
+    },
+    {
+      "id": "US-WI",
+      "name": "Wisconsin",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -89.714,
+      "lat": 44.633
+    },
+    {
+      "id": "US-WV",
+      "name": "West Virginia",
+      "continent": "NA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo esams drmrs magru eqsin",
+      "lon": -80.621,
+      "lat": 38.646
+    },
+    {
+      "id": "US-WY",
+      "name": "Wyoming",
+      "continent": "NA",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo codfw eqiad esams drmrs magru eqsin",
+      "lon": -107.54,
+      "lat": 42.997
+    },
+    {
+      "id": "UY",
+      "name": "Uruguay",
+      "continent": "SA",
+      "first": "magru",
+      "source": "explicit",
+      "preference": "magru eqiad codfw esams ulsfo drmrs eqsin",
+      "lon": -56.025,
+      "lat": -32.791
+    },
+    {
+      "id": "UZ",
+      "name": "Uzbekistan",
+      "continent": "AS",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 63.295,
+      "lat": 41.777
+    },
+    {
+      "id": "VA",
+      "name": "Vatican City",
+      "continent": "EU",
+      "first": "esams",
+      "source": "explicit",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 12.434,
+      "lat": 41.902
+    },
+    {
+      "id": "VC",
+      "name": "Saint Vincent and the Grenadines",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -61.196,
+      "lat": 13.254
+    },
+    {
+      "id": "VE",
+      "name": "Venezuela",
+      "continent": "SA",
+      "first": "eqiad",
+      "source": "explicit",
+      "preference": "eqiad codfw ulsfo magru drmrs esams eqsin",
+      "lon": -66.176,
+      "lat": 7.117
+    },
+    {
+      "id": "VG",
+      "name": "British Virgin Islands",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -64.621,
+      "lat": 18.423
+    },
+    {
+      "id": "VI",
+      "name": "United States Virgin Islands",
+      "continent": "NA",
+      "first": "codfw",
+      "source": "default:global",
+      "preference": "codfw eqiad ulsfo esams drmrs eqsin magru",
+      "lon": -64.772,
+      "lat": 17.741
+    },
+    {
+      "id": "VN",
+      "name": "Vietnam",
+      "continent": "AS",
+      "first": "eqsin",
+      "source": "explicit",
+      "preference": "eqsin ulsfo codfw eqiad drmrs esams magru",
+      "lon": 106.349,
+      "lat": 16.55
+    },
+    {
+      "id": "VU",
+      "name": "Vanuatu",
+      "continent": "OC",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqsin codfw eqiad esams drmrs magru",
+      "lon": 166.85,
+      "lat": -15.225
+    },
+    {
+      "id": "WF",
+      "name": "Wallis and Futuna",
+      "continent": "OC",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqsin codfw eqiad esams drmrs magru",
+      "lon": -178.13,
+      "lat": -14.286
+    },
+    {
+      "id": "WS",
+      "name": "Samoa",
+      "continent": "OC",
+      "first": "ulsfo",
+      "source": "explicit",
+      "preference": "ulsfo eqsin codfw eqiad esams drmrs magru",
+      "lon": -172.437,
+      "lat": -13.631
+    },
+    {
+      "id": "XK",
+      "name": "Kosovo",
+      "continent": "EU",
+      "first": "esams",
+      "source": "default:EU",
+      "preference": "esams drmrs eqiad codfw ulsfo eqsin magru",
+      "lon": 20.873,
+      "lat": 42.57
+    },
+    {
+      "id": "YE",
+      "name": "Yemen",
+      "continent": "AS",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs eqsin esams eqiad codfw ulsfo magru",
+      "lon": 47.52,
+      "lat": 15.944
+    },
+    {
+      "id": "YT",
+      "name": "Mayotte",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs eqsin esams eqiad codfw ulsfo magru",
+      "lon": 45.135,
+      "lat": -12.825
+    },
+    {
+      "id": "ZA",
+      "name": "South Africa",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 25.192,
+      "lat": -28.971
+    },
+    {
+      "id": "ZM",
+      "name": "Zambia",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 27.809,
+      "lat": -13.456
+    },
+    {
+      "id": "ZW",
+      "name": "Zimbabwe",
+      "continent": "AF",
+      "first": "drmrs",
+      "source": "explicit",
+      "preference": "drmrs esams eqsin eqiad codfw ulsfo magru",
+      "lon": 29.851,
+      "lat": -18.997
+    }
+  ]
+}

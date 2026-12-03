@@ -1,0 +1,309 @@
+id,name,continent,first,source,preference,lon,lat
+AD,Andorra,EU,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,1.561,42.542
+AE,United Arab Emirates,AS,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,54.298,23.902
+AF,Afghanistan,AS,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,65.926,33.819
+AG,Antigua,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-61.79,17.078
+AI,Anguilla,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-63.065,18.224
+AL,Albania,EU,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,20.052,41.135
+AM,Armenia,AS,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,44.938,40.287
+AO,Angola,AF,esams,explicit,esams drmrs eqiad eqsin codfw ulsfo magru,17.56,-12.31
+AR,Argentina,SA,magru,explicit,magru eqiad codfw ulsfo esams drmrs eqsin,-64.748,-34.535
+AS,American Samoa,OC,ulsfo,explicit,ulsfo eqsin codfw eqiad esams drmrs magru,-170.718,-14.304
+AT,Austria,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,14.11,47.592
+AU,Australia,OC,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,134.207,-25.632
+AW,Aruba,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-69.983,12.521
+AX,Åland,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,19.944,60.231
+AZ,Azerbaijan,AS,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,47.67,40.342
+BA,Federation of Bosnia and Herzegovina,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,17.508,44.088
+BB,Barbados,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-59.56,13.181
+BD,Bangladesh,AS,eqsin,explicit,eqsin ulsfo codfw eqiad drmrs esams magru,90.233,23.891
+BE,Walloon Brabant,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,4.995,50.315
+BF,Burkina Faso,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,-1.761,12.271
+BG,Bulgaria,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,25.209,42.771
+BH,Bahrain,AS,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,50.542,26.042
+BI,Burundi,AF,esams,explicit,esams drmrs eqsin eqiad codfw ulsfo magru,29.875,-3.359
+BJ,Benin,AF,esams,explicit,esams drmrs eqiad eqsin codfw ulsfo magru,2.327,9.636
+BL,Saint Barthélemy,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-62.841,17.899
+BM,Bermuda,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-64.755,32.314
+BN,Brunei,AS,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,114.592,4.49
+BO,Bolivia,SA,magru,explicit,magru eqiad codfw ulsfo esams drmrs eqsin,-64.698,-16.682
+BQ,Caribbean Netherlands,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-68.274,12.184
+BR,Brazil,SA,magru,explicit,magru eqiad codfw ulsfo esams drmrs eqsin,-53.237,-10.693
+BS,The Bahamas,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-78.038,24.701
+BT,Bhutan,AS,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,90.402,27.412
+BW,Botswana,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,23.809,-22.165
+BY,Belarus,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,28.015,53.52
+BZ,Belize,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-88.719,17.193
+CA-AB,Alberta,NA,ulsfo,explicit,ulsfo eqiad codfw esams drmrs eqsin magru,-114.404,54.984
+CA-BC,British Columbia,NA,ulsfo,explicit,ulsfo eqiad codfw esams drmrs eqsin magru,-124.167,54.777
+CA-MB,Manitoba,NA,eqiad,explicit,eqiad ulsfo codfw esams drmrs eqsin magru,-97.496,54.733
+CA-NB,New Brunswick,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs eqsin magru,-66.382,46.625
+CA-NL,Newfoundland and Labrador,NA,eqiad,explicit,eqiad codfw ulsfo drmrs esams eqsin magru,-61.889,54.225
+CA-NS,Nova Scotia,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs eqsin magru,-63.966,44.915
+CA-NT,Northwest Territories,NA,ulsfo,explicit,ulsfo eqiad codfw esams drmrs eqsin magru,-118.655,64.363
+CA-NU,Nunavut,NA,ulsfo,explicit,ulsfo eqiad codfw esams drmrs eqsin magru,-98.531,65.907
+CA-ON,Ontario,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs eqsin magru,-85.449,49.932
+CA-PE,Prince Edward Island,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs eqsin magru,-63.236,46.401
+CA-QC,Quebec,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs eqsin magru,-71.986,53.41
+CA-SK,Saskatchewan,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs eqsin magru,-105.883,54.195
+CA-YT,Yukon,NA,ulsfo,explicit,ulsfo eqiad codfw esams drmrs eqsin magru,-135.182,63.462
+CC,Cocos,AS,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,96.842,-12.168
+CD,Democratic Republic of the Congo,AF,esams,explicit,esams drmrs eqiad eqsin codfw ulsfo magru,23.638,-2.865
+CF,Central African Republic,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,20.462,6.572
+CG,Republic of the Congo,AF,esams,explicit,esams drmrs eqiad eqsin codfw ulsfo magru,15.221,-0.837
+CH,Switzerland,EU,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,8.206,46.799
+CI,Ivory Coast,AF,esams,explicit,esams drmrs eqsin eqiad codfw ulsfo magru,-5.57,7.626
+CK,Cook Islands,OC,ulsfo,explicit,ulsfo eqsin codfw eqiad esams drmrs magru,-159.787,-21.219
+CL,Chile,SA,magru,explicit,magru eqiad codfw ulsfo drmrs esams eqsin,-70.95,-34.362
+CM,Cameroon,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,12.734,5.681
+CN,People's Republic of China,AS,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,103.346,36.757
+CO,Colombia,SA,eqiad,explicit,eqiad codfw ulsfo magru esams drmrs eqsin,-73.077,3.904
+CR,Costa Rica,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-84.19,9.976
+CU,Cuba,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-78.913,21.629
+CV,Cape Verde,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,-23.637,15.082
+CW,Curaçao,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-68.971,12.196
+CX,Christmas Island,AS,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,105.662,-10.493
+CY,Cyprus,EU,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,33.006,34.917
+CZ,Czech Republic,EU,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,15.319,49.738
+DE,Germany,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,10.352,51.032
+DJ,Djibouti,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,42.56,11.748
+DK,Denmark,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,9.348,56.231
+DM,Dominica,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-61.358,15.439
+DO,Dominican Republic,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-70.505,18.895
+DZ,Algeria,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,2.631,28.056
+EC,Ecuador,SA,eqiad,explicit,eqiad codfw magru ulsfo drmrs esams eqsin,-78.389,-1.445
+EE,Estonia,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,25.838,58.683
+EG,Egypt,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,29.878,26.46
+EH,Western Sahara,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,-12.271,24.212
+ER,Eritrea,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,38.849,15.359
+ES,Spain,EU,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,-3.573,40.372
+ET,Ethiopia,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,39.61,8.614
+FI,Finland,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,26.206,64.261
+FJ,Fiji,OC,ulsfo,explicit,ulsfo eqsin codfw eqiad esams drmrs magru,177.973,-17.823
+FK,Falkland Islands,SA,eqiad,default:SA,eqiad codfw magru esams drmrs ulsfo eqsin,-58.758,-51.745
+FM,Federated States of Micronesia,OC,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,158.233,6.886
+FO,Faroe Islands,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,-6.884,62.17
+FR,France,EU,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,2.461,46.572
+GA,Gabon,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,11.789,-0.586
+GB,England,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,-1.461,52.572
+GD,Grenada,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-61.682,12.117
+GE,Georgia,AS,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,43.524,42.173
+GF,French Guiana,SA,eqiad,default:SA,eqiad codfw magru esams drmrs ulsfo eqsin,-53.248,3.925
+GG,Guernsey,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,-2.572,49.468
+GH,Ghana,AF,esams,explicit,esams drmrs eqsin eqiad codfw ulsfo magru,-1.217,7.948
+GL,Greenland,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-41.803,73.084
+GM,The Gambia,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,-15.396,13.451
+GN,Guinea,AF,esams,explicit,esams drmrs eqsin eqiad codfw ulsfo magru,-10.934,10.437
+GP,Guadeloupe,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-61.675,16.166
+GQ,Equatorial Guinea,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,10.47,1.565
+GR,Greece,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,22.566,39.461
+GS,South Georgia and the South Sandwich Islands,AN,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-36.694,-54.364
+GT,Guatemala,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-90.367,15.69
+GU,Guam,OC,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,144.768,13.442
+GW,Guinea-Bissau,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,-14.924,12.064
+GY,Guyana,SA,eqiad,default:SA,eqiad codfw magru esams drmrs ulsfo eqsin,-58.98,4.79
+HK,Hong Kong,AS,eqsin,explicit,eqsin ulsfo codfw eqiad drmrs esams magru,114.139,22.439
+HM,Heard Island and McDonald Islands,AN,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,73.52,-53.087
+HN,Honduras,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-86.618,14.826
+HR,Croatia,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,16.419,45.157
+HT,Haiti,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-72.677,18.928
+HU,Hungary,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,19.379,47.166
+ID,Indonesia,AS,eqsin,explicit,eqsin ulsfo codfw eqiad drmrs esams magru,114.014,-0.191
+IE,Ireland,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,-8.142,53.161
+IL,Israel,AS,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,34.991,31.433
+IM,Isle of Man,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,-4.539,54.224
+IN,India,AS,eqsin,explicit,eqsin drmrs esams eqiad codfw ulsfo magru,79.534,22.8
+IO,British Indian Ocean Territory,AS,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,72.445,-7.331
+IQ,Iraq,AS,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,43.774,33.01
+IR,Iran,AS,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,54.44,32.532
+IS,Iceland,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,-18.58,64.998
+IT,Italy,EU,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,12.301,43.486
+JE,Jersey,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,-2.127,49.218
+JM,Jamaica,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-77.314,18.157
+JO,Jordan,AS,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,36.758,31.239
+JP,Japan,AS,eqsin,explicit,eqsin ulsfo codfw eqiad drmrs esams magru,137.883,36.634
+KE,Kenya,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,37.796,0.6
+KG,Kyrgyzstan,AS,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,74.509,41.474
+KH,Cambodia,AS,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,104.906,12.72
+KI,Kiribati,OC,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,-157.374,1.854
+KM,Comoros,AF,esams,default:AF,esams drmrs eqiad codfw ulsfo eqsin magru,43.339,-11.654
+KN,Saint Kitts and Nevis,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-62.748,17.327
+KP,North Korea,AS,ulsfo,explicit,ulsfo codfw eqiad esams drmrs eqsin magru,127.16,40.14
+KR,South Korea,AS,eqsin,explicit,eqsin ulsfo codfw eqiad drmrs esams magru,127.868,36.451
+KW,Kuwait,AS,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,47.563,29.316
+KY,Cayman Islands,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-81.285,19.321
+KZ,Kazakhstan,AS,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,67.247,48.362
+LA,Laos,AS,eqsin,explicit,eqsin ulsfo codfw eqiad drmrs esams magru,103.775,18.487
+LB,Lebanon,AS,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,35.878,33.922
+LC,Saint Lucia,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-60.97,13.895
+LI,Liechtenstein,EU,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,9.536,47.137
+LK,Sri Lanka,AS,eqsin,explicit,eqsin drmrs esams eqiad codfw ulsfo magru,80.704,7.607
+LR,Liberia,AF,esams,explicit,esams drmrs eqsin eqiad codfw ulsfo magru,-9.32,6.452
+LS,Lesotho,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,28.229,-29.579
+LT,Lithuania,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,23.902,55.324
+LU,Luxembourg,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,6.072,49.767
+LV,Latvia,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,24.92,56.86
+LY,Libya,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,18.067,27.017
+MA,Morocco,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,-8.728,29.767
+MC,Monaco,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,7.406,43.753
+MD,Moldova,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,28.466,47.187
+ME,Montenegro,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,19.239,42.788
+MF,Saint Martin,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-63.06,18.089
+MG,Madagascar,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,46.741,-19.32
+MH,Marshall Islands,OC,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,171.186,7.106
+MK,North Macedonia,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,21.681,41.595
+ML,Mali,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,-3.59,17.315
+MM,Myanmar,AS,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,96.495,21.15
+MN,Mongolia,AS,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,103.124,46.956
+MO,Macau,AS,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,113.509,22.223
+MP,Northern Mariana Islands,OC,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,145.744,15.181
+MQ,Martinique,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-61.021,14.658
+MR,Mauritania,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,-10.369,20.221
+MS,Montserrat,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-62.185,16.739
+MT,Malta,EU,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,14.443,35.89
+MU,Mauritius,AF,eqsin,explicit,eqsin esams drmrs eqiad codfw ulsfo magru,57.571,-20.278
+MV,Maldives,AS,eqsin,explicit,eqsin ulsfo codfw eqiad drmrs esams magru,73.411,3.261
+MW,Malawi,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,34.282,-13.206
+MX,Mexico,NA,codfw,explicit,codfw ulsfo eqiad esams drmrs eqsin magru,-102.153,23.917
+MY,Malaysia,AS,eqsin,explicit,eqsin ulsfo codfw eqiad drmrs esams magru,114.717,3.615
+MZ,Mozambique,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,35.603,-17.196
+NA,Namibia,AF,esams,explicit,esams drmrs eqiad eqsin codfw ulsfo magru,17.195,-22.07
+NC,New Caledonia,OC,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,165.481,-21.325
+NE,Niger,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,9.332,17.412
+NF,Norfolk Island,OC,ulsfo,explicit,ulsfo eqsin codfw eqiad esams drmrs magru,167.949,-29.051
+NG,Nigeria,AF,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,8.08,9.592
+NI,Nicaragua,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-85.032,12.845
+NL,Netherlands,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,5.633,52.276
+NO,Norway,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,12.159,63.786
+NP,Nepal,AS,eqsin,explicit,eqsin ulsfo codfw eqiad drmrs esams magru,83.947,28.258
+NR,Nauru,OC,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,166.933,-0.519
+NU,Niue,OC,ulsfo,explicit,ulsfo eqsin codfw eqiad esams drmrs magru,-169.87,-19.049
+NZ,New Zealand,OC,ulsfo,explicit,ulsfo eqsin codfw eqiad esams drmrs magru,170.611,-43.949
+OM,Oman,AS,eqsin,explicit,eqsin drmrs esams eqiad ulsfo codfw magru,56.056,20.557
+PA,Panama,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-80.111,8.527
+PE,Peru,SA,magru,explicit,magru eqiad codfw ulsfo esams drmrs eqsin,-74.421,-9.107
+PF,French Polynesia,OC,ulsfo,explicit,ulsfo eqsin codfw eqiad esams drmrs magru,-149.42,-17.663
+PG,Papua New Guinea,OC,ulsfo,explicit,ulsfo eqsin codfw eqiad esams drmrs magru,144.234,-6.605
+PH,Philippines,AS,eqsin,explicit,eqsin ulsfo codfw eqiad drmrs esams magru,121.42,15.947
+PK,Pakistan,AS,eqsin,explicit,eqsin drmrs esams eqiad codfw ulsfo magru,69.168,29.884
+PL,Poland,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,19.42,52.112
+PM,Saint Pierre and Miquelon,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-56.327,46.946
+PN,Pitcairn Islands,OC,ulsfo,explicit,ulsfo eqsin codfw eqiad esams drmrs magru,-128.317,-24.365
+PR,Puerto Rico,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-66.482,18.231
+PS,West Bank,AS,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,35.248,31.947
+PT,Portugal,EU,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,-7.985,39.652
+PW,Palau,OC,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,134.58,7.513
+PY,Paraguay,SA,magru,explicit,magru eqiad codfw ulsfo esams drmrs eqsin,-58.443,-23.209
+QA,Qatar,AS,eqsin,explicit,eqsin drmrs esams eqiad codfw ulsfo magru,51.185,25.305
+RE,Réunion,AF,eqsin,explicit,eqsin drmrs esams eqiad codfw ulsfo magru,55.541,-21.118
+RO,Romania,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,24.983,45.848
+RS,Serbia,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,21.073,43.772
+RU,Russia,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,95.14,65.743
+RW,Rwanda,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,29.92,-1.99
+SA,Saudi Arabia,AS,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,44.665,24.089
+SB,Solomon Islands,OC,ulsfo,explicit,ulsfo eqsin codfw eqiad esams drmrs magru,160.169,-9.625
+SC,Seychelles,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,55.476,-4.661
+SD,Sudan,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,29.907,15.968
+SE,Sweden,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,16.247,62.434
+SG,Singapore,AS,eqsin,explicit,eqsin ulsfo codfw eqiad drmrs esams magru,103.817,1.359
+SH,Saint Helena,AF,esams,default:AF,esams drmrs eqiad codfw ulsfo eqsin magru,-5.716,-15.959
+SI,Slovenia,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,14.801,46.116
+SJ,Svalbard,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,15.943,78.556
+SK,Slovakia,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,19.469,48.711
+SL,Sierra Leone,AF,esams,explicit,esams drmrs eqsin eqiad codfw ulsfo magru,-11.785,8.571
+SM,San Marino,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,12.459,43.942
+SN,Senegal,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,-14.469,14.365
+SO,Somalia,AF,esams,explicit,esams drmrs eqsin eqiad codfw ulsfo magru,45.679,4.739
+SR,Suriname,SA,eqiad,default:SA,eqiad codfw magru esams drmrs ulsfo eqsin,-55.912,4.13
+SS,South Sudan,AF,esams,explicit,esams drmrs eqiad eqsin codfw ulsfo magru,30.251,7.309
+ST,São Tomé and Príncipe,AF,esams,default:AF,esams drmrs eqiad codfw ulsfo eqsin magru,6.607,0.238
+SV,El Salvador,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-88.871,13.74
+SX,Sint Maarten,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-63.057,18.051
+SY,Syria,AS,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,38.484,35.017
+SZ,Eswatini,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,31.482,-26.558
+TC,Turks and Caicos Islands,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-71.741,21.812
+TD,Chad,AF,drmrs,explicit,drmrs esams eqiad eqsin codfw ulsfo magru,18.635,15.275
+TF,French Southern and Antarctic Lands,AN,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,69.495,-49.304
+TG,Togo,AF,esams,explicit,esams drmrs eqiad eqsin codfw ulsfo magru,0.964,8.521
+TH,Thailand,AS,eqsin,explicit,eqsin ulsfo codfw eqiad drmrs esams magru,101.004,15.099
+TJ,Tajikistan,AS,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,71.027,38.535
+TK,Tokelau,OC,ulsfo,explicit,ulsfo eqsin codfw eqiad esams drmrs magru,-172.488,-8.565
+TL,East Timor,AS,eqsin,explicit,eqsin ulsfo codfw eqiad drmrs esams magru,125.923,-8.81
+TM,Turkmenistan,AS,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,59.448,39.125
+TN,Tunisia,AF,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,9.551,34.089
+TO,Tonga,OC,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,-175.217,-21.167
+TR,Turkey,AS,drmrs,explicit,drmrs esams eqiad codfw ulsfo eqsin magru,35.41,39.062
+TT,Trinidad and Tobago,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-61.293,10.421
+TV,Tuvalu,OC,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,179.206,-8.503
+TW,Taiwan,AS,eqsin,explicit,eqsin ulsfo codfw eqiad esams drmrs magru,120.959,23.748
+TZ,Tanzania,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,34.787,-6.269
+UA,Ukraine,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,31.315,49.197
+UG,Uganda,AF,esams,explicit,esams drmrs eqsin eqiad codfw ulsfo magru,32.369,1.274
+US-AK,Alaska,NA,ulsfo,explicit,ulsfo codfw eqiad drmrs esams eqsin magru,-152.617,64.318
+US-AL,Alabama,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-86.832,32.782
+US-AR,Arkansas,NA,codfw,explicit,codfw eqiad ulsfo esams drmrs magru eqsin,-92.448,34.898
+US-AZ,Arizona,NA,ulsfo,explicit,ulsfo codfw eqiad esams drmrs magru eqsin,-111.656,34.273
+US-CA,California,NA,ulsfo,explicit,ulsfo codfw eqiad esams drmrs magru eqsin,-119.464,37.187
+US-CO,Colorado,NA,codfw,explicit,codfw ulsfo eqiad esams drmrs magru eqsin,-105.533,38.999
+US-CT,Connecticut,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-72.726,41.627
+US-DC,Washington,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-77.019,38.918
+US-DE,Delaware,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-75.504,38.993
+US-FL,Florida,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-82.458,28.657
+US-GA,Georgia,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-83.447,32.649
+US-HI,Hawaii,NA,ulsfo,explicit,ulsfo codfw eqiad esams drmrs eqsin magru,-155.51,19.612
+US-IA,Iowa,NA,codfw,explicit,codfw eqiad ulsfo esams drmrs magru eqsin,-93.491,42.088
+US-ID,Idaho,NA,ulsfo,explicit,ulsfo codfw eqiad esams drmrs magru eqsin,-114.605,44.354
+US-IL,Illinois,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-89.154,40.101
+US-IN,Indiana,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-86.289,39.904
+US-KS,Kansas,NA,codfw,explicit,codfw eqiad ulsfo esams drmrs magru eqsin,-98.367,38.494
+US-KY,Kentucky,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-85.296,37.54
+US-LA,Louisiana,NA,codfw,explicit,codfw eqiad ulsfo esams drmrs magru eqsin,-92.006,31.079
+US-MA,Massachusetts,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-71.819,42.275
+US-MD,Maryland,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-76.795,39.069
+US-ME,Maine,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-69.255,45.392
+US-MI,Michigan,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-85.674,44.838
+US-MN,Minnesota,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-94.198,46.31
+US-MO,Missouri,NA,codfw,explicit,codfw eqiad ulsfo esams drmrs magru eqsin,-92.472,38.373
+US-MS,Mississippi,NA,codfw,explicit,codfw eqiad ulsfo esams drmrs magru eqsin,-89.674,32.75
+US-MT,Montana,NA,ulsfo,explicit,ulsfo codfw eqiad esams drmrs magru eqsin,-109.613,47.051
+US-NC,North Carolina,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-79.413,35.57
+US-ND,North Dakota,NA,codfw,explicit,codfw eqiad ulsfo esams drmrs magru eqsin,-100.456,47.449
+US-NE,Nebraska,NA,codfw,explicit,codfw eqiad ulsfo esams drmrs magru eqsin,-99.775,41.542
+US-NH,New Hampshire,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-71.582,43.682
+US-NJ,New Jersey,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-74.668,40.194
+US-NM,New Mexico,NA,codfw,explicit,codfw ulsfo eqiad esams drmrs magru eqsin,-106.115,34.408
+US-NV,Nevada,NA,ulsfo,explicit,ulsfo codfw eqiad esams drmrs magru eqsin,-116.628,39.329
+US-NY,New York,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-75.768,43.051
+US-OH,Ohio,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-82.718,40.413
+US-OK,Oklahoma,NA,codfw,explicit,codfw eqiad ulsfo esams drmrs magru eqsin,-97.497,35.595
+US-OR,Oregon,NA,ulsfo,explicit,ulsfo codfw eqiad esams drmrs magru eqsin,-120.551,43.939
+US-PA,Pennsylvania,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-77.84,40.904
+US-RI,Rhode Island,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-71.597,41.701
+US-SC,South Carolina,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-80.894,33.918
+US-SD,South Dakota,NA,codfw,explicit,codfw eqiad ulsfo esams drmrs magru eqsin,-100.219,44.449
+US-TN,Tennessee,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-86.347,35.868
+US-TX,Texas,NA,codfw,explicit,codfw eqiad ulsfo esams drmrs magru eqsin,-99.329,31.486
+US-UT,Utah,NA,ulsfo,explicit,ulsfo codfw eqiad esams drmrs magru eqsin,-111.666,39.309
+US-VA,Virginia,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-78.895,37.533
+US-VT,Vermont,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-72.67,44.07
+US-WA,Washington,NA,ulsfo,explicit,ulsfo codfw eqiad esams drmrs magru eqsin,-120.421,47.377
+US-WI,Wisconsin,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-89.714,44.633
+US-WV,West Virginia,NA,eqiad,explicit,eqiad codfw ulsfo esams drmrs magru eqsin,-80.621,38.646
+US-WY,Wyoming,NA,ulsfo,explicit,ulsfo codfw eqiad esams drmrs magru eqsin,-107.54,42.997
+UY,Uruguay,SA,magru,explicit,magru eqiad codfw esams ulsfo drmrs eqsin,-56.025,-32.791
+UZ,Uzbekistan,AS,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,63.295,41.777
+VA,Vatican City,EU,esams,explicit,esams drmrs eqiad codfw ulsfo eqsin magru,12.434,41.902
+VC,Saint Vincent and the Grenadines,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-61.196,13.254
+VE,Venezuela,SA,eqiad,explicit,eqiad codfw ulsfo magru drmrs esams eqsin,-66.176,7.117
+VG,British Virgin Islands,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-64.621,18.423
+VI,United States Virgin Islands,NA,codfw,default:global,codfw eqiad ulsfo esams drmrs eqsin magru,-64.772,17.741
+VN,Vietnam,AS,eqsin,explicit,eqsin ulsfo codfw eqiad drmrs esams magru,106.349,16.55
+VU,Vanuatu,OC,ulsfo,explicit,ulsfo eqsin codfw eqiad esams drmrs magru,166.85,-15.225
+WF,Wallis and Futuna,OC,ulsfo,explicit,ulsfo eqsin codfw eqiad esams drmrs magru,-178.13,-14.286
+WS,Samoa,OC,ulsfo,explicit,ulsfo eqsin codfw eqiad esams drmrs magru,-172.437,-13.631
+XK,Kosovo,EU,esams,default:EU,esams drmrs eqiad codfw ulsfo eqsin magru,20.873,42.57
+YE,Yemen,AS,drmrs,explicit,drmrs eqsin esams eqiad codfw ulsfo magru,47.52,15.944
+YT,Mayotte,AF,drmrs,explicit,drmrs eqsin esams eqiad codfw ulsfo magru,45.135,-12.825
+ZA,South Africa,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,25.192,-28.971
+ZM,Zambia,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,27.809,-13.456
+ZW,Zimbabwe,AF,drmrs,explicit,drmrs esams eqsin eqiad codfw ulsfo magru,29.851,-18.997

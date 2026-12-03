@@ -1,0 +1,23 @@
+{
+  "name": "wmf-geomap",
+  "version": "1.0.0",
+  "description": "Map each country (and US state / Canadian province) to its first-choice Wikimedia data center from operations/dns geo-maps",
+  "type": "module",
+  "bin": {
+    "wmf-geomap": "bin/build.js"
+  },
+  "scripts": {
+    "build": "node bin/build.js",
+    "build:offline": "node bin/build.js --offline",
+    "build:png": "node bin/build.js --png"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "d3-geo": "^3.1.1"
+  },
+  "optionalDependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
